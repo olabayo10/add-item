@@ -1,0 +1,17 @@
+body {
+    background-color: rgb(63, 124, 6);
+}
+
+.first-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+button {
+    padding: 3px 6px;
+    border-radius: 5px;
+}
+
+
